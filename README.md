@@ -150,7 +150,7 @@ Read the complete project tutorial on Hackster.io:
 
 **KiwisIoT Login:** https://kiwisiot.in/login
 
-**KiwisIoT Projects Repository:** https://github.com/Kiwistron/KiwisIoT-Projects/tree/main
+**KiwisIoT Projects Repository:** https://github.com/Kiwistron/KiwisIoT-Projects
 
 **ESP8266 Code Upload Guide:** https://kiwisiot.in/blog/how-to-upload-code-in-esp8266-2
 
